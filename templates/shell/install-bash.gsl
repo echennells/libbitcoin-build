@@ -222,7 +222,7 @@ endfunction
 .template 1
 .
 .macro initialize_pre_copyleft()
-.   shebang("bash")
+#!/usr/bin/env bash
 .endmacro # initialize_pre_copyleft
 .
 .macro initialize_post_copyleft()
